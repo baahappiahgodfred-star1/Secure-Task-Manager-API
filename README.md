@@ -322,4 +322,4 @@ Centralized error management for consistent API responses.
 
 ## Author
 
-Sylvestre IBOMBO GAKOSSO
+Godfred Appiah Baah
